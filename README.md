@@ -41,17 +41,17 @@ python attendance.py
 
 
 attendance-management-system/
-├── attendance.py          # Main application
-├── automaticAttedance.py  # Automatic attendance logic
-├── takeImage.py          # Capture student images
-├── trainImage.py         # Train face recognition model
-├── show_attendance.py    # Display attendance reports
-├── reset.py             # Reset system data
-├── takemanually.py      # Manual attendance entry
-├── requirements.txt     # Project dependencies
+├── attendance.py                 # Main application
+├── automaticAttendance.py        # Automatic attendance logic
+├── takeimage.py                  # Capture student images
+├── trainimage.py                 # Train face recognition model
+├── show_attendance.py            # Display attendance reports
+├── reset.py                      # Reset system data
+├── takenmanually.py              # Manual attendance entry
+├── requirements.txt              # Project dependencies
 ├── haarcascade_frontalface_alt.xml    # Face detection model
 ├── haarcascade_frontalface_default.xml # Face detection model
-└── AMS.ico              # Application icon
+└── AMS.ico                       # Application icon
 
 
 \\\
