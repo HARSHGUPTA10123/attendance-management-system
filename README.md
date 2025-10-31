@@ -38,6 +38,8 @@ python attendance.py
 
 ## 📁 Project Structure
 \\\
+
+
 attendance-management-system/
 ├── attendance.py          # Main application
 ├── automaticAttedance.py  # Automatic attendance logic
@@ -50,6 +52,8 @@ attendance-management-system/
 ├── haarcascade_frontalface_alt.xml    # Face detection model
 ├── haarcascade_frontalface_default.xml # Face detection model
 └── AMS.ico              # Application icon
+
+
 \\\
 
 ## 👨‍💻 Developer
