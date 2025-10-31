@@ -1,0 +1,46 @@
+# Create clean .gitignore file
+@"
+# Virtual Environments
+attendance_env/
+venv/
+env/
+ENV/
+
+# Data and Training Files (should not be uploaded)
+TrainingImage/
+TrainingImageLabel/
+StudentDetails/
+Attendance/
+UI_Image/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+bash.exe.stackdump
+
+# Project screenshots and snapshots
+Project Snap/
+
+# Configuration files
+_config.yml
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+"@ | Out-File -FilePath .gitignore -Encoding utf8
