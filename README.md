@@ -33,33 +33,14 @@ cd attendance-management-system
 # Install required dependencies
 pip install -r requirements.txt
 
+# Create necessary folders for the system
+mkdir Attendance StudentDetails StudentImages TrainingImage TrainingImageLabel
+
 # Launch the application
 python attendance.py
 ```
 
-## 🚀 Usage Guide
-
-### 1. **Student Registration**
-   - Run `takeimage.py` to capture student facial data
-   - System captures multiple angles for better recognition
-
-### 2. **Model Training**
-   - Execute `trainimage.py` to train the face recognition model
-   - Creates trained dataset for accurate identification
-
-### 3. **Automatic Attendance**
-   - Use `attendance.py` for real-time attendance marking
-   - System automatically detects and records presence
-
-### 4. **View Reports**
-   - Check `show_attendance.py` for detailed attendance records
-   - Export data to Excel for further analysis
-
-### 5. **Manual Options**
-   - `takenmanually.py` for manual attendance entry
-   - `reset.py` for system data reset when needed
-
-## 📁 Project Structure
+## 📁 Required Folder Structure
 
 ```
 attendance-management-system/
@@ -77,21 +58,46 @@ attendance-management-system/
 ├── 🎭 haarcascade_frontalface_default.xml # Alternate face detection model
 ├── 🖼️ AMS.ico                       # Application icon
 │
-├── 📁 TrainingImageLabel/           # Trained model data storage
-├── 📁 StudentDetails/               # Student information database
-├── 📁 Attendance/                   # Attendance records storage
-└── 📁 StudentImages/                # Captured student images database
+├── 📁 Attendance/                   # ✅ Stores attendance records (CSV files)
+├── 📁 StudentDetails/               # ✅ Stores student information database
+├── 📁 StudentImages/                # ✅ Stores captured student images
+├── 📁 TrainingImage/                # ✅ Stores training images
+└── 📁 TrainingImageLabel/           # ✅ Stores trained model data
 ```
 
-## 🔧 Module Details
+## 🚀 Usage Guide
 
-- **`attendance.py`** - Main GUI application with dashboard
-- **`automaticAttendance.py`** - Real-time face detection and recognition engine
-- **`takeimage.py`** - Handles student enrollment and image capture
-- **`trainimage.py`** - Machine learning model training pipeline
-- **`show_attendance.py`** - Report generation and data visualization
-- **`reset.py`** - System cleanup and data management
-- **`takenmanually.py`** - Backup manual entry system
+### 1. **Folder Setup** ⚠️ IMPORTANT
+   - Create these folders manually or run the setup command above:
+     - `Attendance/` - for storing attendance records
+     - `StudentDetails/` - for student information
+     - `StudentImages/` - for captured face images
+     - `TrainingImage/` - for training data
+     - `TrainingImageLabel/` - for trained models
+
+### 2. **Student Registration**
+   - Run `takeimage.py` to capture student facial data
+   - Images are automatically saved in `StudentImages/` folder
+
+### 3. **Model Training**
+   - Execute `trainimage.py` to train the face recognition model
+   - Training data stored in `TrainingImageLabel/` folder
+
+### 4. **Automatic Attendance**
+   - Use `attendance.py` for real-time attendance marking
+   - Attendance records saved in `Attendance/` folder as CSV files
+
+### 5. **View Reports**
+   - Check `show_attendance.py` for detailed attendance records
+   - Data is read from `Attendance/` folder
+
+## 🔧 Folder Purposes
+
+- **`Attendance/`** - Stores all attendance records in CSV format with timestamps
+- **`StudentDetails/`** - Contains student information and enrollment data
+- **`StudentImages/`** - Repository of all captured student face images
+- **`TrainingImage/`** - Preprocessed images used for model training
+- **`TrainingImageLabel/`** - Trained model files for face recognition
 
 ## 👨‍💻 Developer
 
@@ -103,3 +109,5 @@ attendance-management-system/
 ---
 
 *Built with ❤️ using Python and OpenCV for smart educational solutions*
+
+**Note**: Make sure all required folders are created before running the application to avoid file path errors.
