@@ -21,7 +21,7 @@ A complete AI-powered attendance tracking system with real-time face detection a
 ## 📦 Installation
 \\\ash
 # Clone repository
-git clone https://github.com/yourusername/attendance-management-system.git
+git clone https://github.com/HARSHGUPTA10123/attendance-management-system.git
 
 # Install dependencies
 pip install -r requirements.txt
@@ -59,3 +59,4 @@ Computer Science Engineering Student
 
 ---
 *Built with ❤️ using Python and OpenCV*
+
